@@ -1,0 +1,19 @@
+:root { --bg: #f7f5f0; --surface: #fff; --fg: #141414; --muted: #63615d; --line: #e6e3db; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 17px/1.6 ui-rounded, "SF Pro Rounded", -apple-system, "Hiragino Sans", system-ui, sans-serif; }
+header, main, footer { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; justify-content: space-between; align-items: center; padding-top: 22px; padding-bottom: 22px; }
+.brand { font-weight: 800; letter-spacing: .04em; color: var(--fg); text-decoration: none; }
+nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 15px; font-weight: 600; }
+nav a[aria-current] { color: var(--fg); }
+h1 { font-size: 32px; line-height: 1.15; letter-spacing: -.01em; margin: 26px 0 4px; }
+h2 { font-size: 19px; margin: 34px 0 6px; }
+p, li { color: #2b2a28; }
+ul { padding-left: 22px; }
+li { margin-bottom: 4px; }
+.updated, footer { color: var(--muted); font-size: 14px; }
+.card { background: var(--surface); border-radius: 22px; padding: 16px 20px; margin: 18px 0; }
+.card p { margin: 6px 0; }
+a { color: #566780; }
+footer { padding-top: 40px; padding-bottom: 40px; }
